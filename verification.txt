@@ -1,0 +1,11 @@
+test_invalid_agent (test_lab.LabTests.test_invalid_agent) ... ok
+test_live_boundary (test_lab.LabTests.test_live_boundary) ... ok
+test_live_failure (test_lab.LabTests.test_live_failure) ... ok
+test_missing_cli (test_lab.LabTests.test_missing_cli) ... ok
+test_mock_all_tasks (test_lab.LabTests.test_mock_all_tasks) ... ok
+test_mock_review (test_lab.LabTests.test_mock_review) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.036s
+
+OK
